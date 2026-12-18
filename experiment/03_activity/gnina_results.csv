@@ -1,0 +1,4 @@
+candidate_id,affinity_kcal_mol,cnn_pose_score,cnn_affinity,pose_rule
+3,-4.76938,0.7468724251,4.1747188568,one top pose per candidate; affinity lower is better; CNN pose score higher is better
+4,-5.61658,0.7650725245,3.9778516293,one top pose per candidate; affinity lower is better; CNN pose score higher is better
+5,-3.85579,0.3119553626,4.6435050964,one top pose per candidate; affinity lower is better; CNN pose score higher is better

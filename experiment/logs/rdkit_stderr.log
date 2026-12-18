@@ -1,0 +1,23 @@
+[16:05:40] Explicit valence for atom # 13 P, 7, is greater than permitted
+[16:05:49] Explicit valence for atom # 29 P, 7, is greater than permitted
+[16:05:51] Explicit valence for atom # 91 P, 7, is greater than permitted
+[16:16:10] WARNING: not removing hydrogen atom without neighbors
+[16:19:25] Explicit valence for atom # 17 P, 7, is greater than permitted
+[16:19:25] Explicit valence for atom # 1 P, 7, is greater than permitted
+[16:19:27] Explicit valence for atom # 1 P, 7, is greater than permitted
+[16:19:37] Explicit valence for atom # 1 P, 7, is greater than permitted
+[16:20:20] WARNING: not removing hydrogen atom without neighbors
+[16:20:20] WARNING: not removing hydrogen atom without neighbors
+[16:23:32] Explicit valence for atom # 19 P, 7, is greater than permitted
+[16:23:33] Explicit valence for atom # 1 P, 7, is greater than permitted
+[16:23:40] Explicit valence for atom # 16 P, 7, is greater than permitted
+[16:29:39] Explicit valence for atom # 3 Ar, 1, is greater than permitted
+[16:37:29] WARNING: not removing hydrogen atom without neighbors
+[16:40:52] WARNING: not removing hydrogen atom without neighbors
+[16:41:13] WARNING: not removing hydrogen atom without neighbors
+[16:41:30] WARNING: not removing hydrogen atom without neighbors
+[16:43:03] WARNING: not removing hydrogen atom without neighbors
+[16:43:03] WARNING: not removing hydrogen atom without neighbors
+[16:43:03] WARNING: not removing hydrogen atom without neighbors
+[16:43:37] Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 5 6 10 11 15 16 17 19 20 21
+[16:43:37] Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 5 6 10 11 15 16 17 19 20 21

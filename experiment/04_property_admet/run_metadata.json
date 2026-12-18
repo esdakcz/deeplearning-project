@@ -1,0 +1,20 @@
+{
+  "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "admet-ai": "2.0.1",
+    "pandas": "3.1.1"
+  },
+  "official_url": "https://github.com/swansonk14/admet_ai",
+  "weight_identifier": "ADMET-AI v2 bundled pretrained weights",
+  "weight_hash": "not exposed by package",
+  "featurizer": "Chemprop v2",
+  "command": "C:\\Users\\DS\\deep-learning\\predict_admet_ai.py C:\\Users\\DS\\deep-learning\\deeplearning-project\\experiment\\05_selection\\scaffold_representatives.csv C:\\Users\\DS\\deep-learning\\deeplearning-project\\experiment\\04_property_admet\\admet_predictions.csv --smiles-column smiles",
+  "input_sha256": "eb46642770d257fa720c4f11c4272af813febef296da3990461e710b1b7664f6",
+  "failures": [],
+  "notes": [
+    "No fitting or retraining was performed.",
+    "Local v2 predictions are not expected to exactly match web v1.",
+    "logS, BACE logit, sigmoid score, and DrugBank percentile are distinct quantities."
+  ]
+}
